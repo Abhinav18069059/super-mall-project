@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+nav {
+  background: #1a73e8;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Banner */
+.hero img {
+  width: 100%;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+/* Section Styles */
+section {
+  padding: 20px;
+}
+h2 {
+  margin-bottom: 10px;
+}
+
+/* Grids */
+.category-grid, .shop-grid, .deal-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card, .deal-card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  background: #fff;
+  transition: transform 0.2s;
+}
+.card:hover, .deal-card:hover {
+  transform: scale(1.05);
+}
+.card img, .deal-card img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 5px;
+}
+
+/* Deals */
+.deal-card {
+  position: relative;
+}
+.old-price {
+  text-decoration: line-through;
+  color: #777;
+  font-size: 14px;
+}
+.discount {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 3px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #111;
+  color: white;
+  padding: 15px;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel | SuperMall</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50">
+  <h2>Admin Panel</h2>
+  <p class="alert">Only admins can access this page</p>
+
+  <section>
+    <h3 class="h2">Categories</h3>
+    <input id="catName" class="input" placeholder="Category Name">
+    <button id="catAdd" class="btn">Add</button>
+    <ul id="catList" class="list"></ul>
+  </section>
+
+  <section>
+    <h3 class="h2">Floors</h3>
+    <input id="floorName" class="input" placeholder="Floor Name">
+    <input id="floorNumber" class="input" type="number" placeholder="Number">
+    <button id="floorAdd" class="btn">Add</button>
+    <ul id="floorList" class="list"></ul>
+  </section>
+
+  <section>
+    <h3 class="h2">Shops</h3>
+    <input id="shopName" class="input" placeholder="Shop Name">
+    <select id="shopCategory" class="input"></select>
+    <select id="shopFloor" class="input"></select>
+    <input id="shopLocation" class="input" placeholder="Location">
+    <input id="shopLogo" class="input" placeholder="Logo URL">
+    <button id="shopAdd" class="btn">Add</button>
+    <ul id="shopListAdmin" class="list"></ul>
+  </section>
+
+  <section>
+    <h3 class="h2">Offers</h3>
+    <select id="offerShop" class="input"></select>
+    <input id="offerTitle" class="input" placeholder="Offer Title">
+    <input id="offerDiscount" class="input" type="number" placeholder="Discount %">
+    <input id="offerStart" class="input" type="date">
+    <input id="offerEnd" class="input" type="date">
+    <button id="offerAdd" class="btn">Add</button>
+    <ul id="offerListAdmin" class="list"></ul>
+  </section>
+
+  <!-- Firebase + project scripts -->
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="assets/js/logging.js"></script>
+  <script type="module" src="assets/js/auth.js"></script>
+  <script type="module" src="assets/js/db.js"></script>
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>

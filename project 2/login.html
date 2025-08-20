@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | SuperMall</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50">
+  <h2>Login</h2>
+  <input id="email" class="input" placeholder="Email">
+  <input id="password" class="input" type="password" placeholder="Password">
+
+  <div>
+    <button id="loginBtn" class="btn">Login</button>
+    <button id="signupBtn" class="btn">Sign Up</button>
+    <button id="logoutBtn" class="btn danger">Logout</button>
+  </div>
+
+  <!-- ✅ Load Firebase directly (compat version gives global firebase/auth/db) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script>
+    // Your Firebase config
+    const firebaseConfig = {
+      apiKey: "AIzaSyDIsbSe5jaGpY39WLI2OBP3FmWkiv3av7E",
+      authDomain: "supermall-web-applicatio-37240.firebaseapp.com",
+      databaseURL: "https://supermall-web-applicatio-37240-default-rtdb.firebaseio.com",
+      projectId: "supermall-web-applicatio-37240",
+      storageBucket: "supermall-web-applicatio-37240.firebasestorage.app",
+      messagingSenderId: "404089023309",
+      appId: "1:404089023309:web:8145855b3ea1188bca2504",
+      measurementId: "G-L600F0Q6FJ"
+    };
+
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+
+    // ✅ Now auth + db are truly global
+    window.auth = firebase.auth();
+    window.db = firebase.firestore();
+  </script>
+
+  <!-- Your login logic -->
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
